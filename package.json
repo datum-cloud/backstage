@@ -71,7 +71,8 @@
     "@internationalized/date": "^3.12.4",
     "isomorphic-git": "^1.38.6",
     "cross-spawn": "^7.1.0",
-    "websocket-driver": "^0.8.0"
+    "websocket-driver": "^0.8.0",
+    "ws": "^8.23.0"
   },
   "prettier": "@backstage/cli/config/prettier",
   "lint-staged": {
