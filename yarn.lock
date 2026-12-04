@@ -20394,8 +20394,8 @@ __metadata:
   linkType: hard
 
 "isomorphic-git@npm:^1.38.6":
-  version: 1.44.19
-  resolution: "isomorphic-git@npm:1.44.19"
+  version: 1.44.20
+  resolution: "isomorphic-git@npm:1.44.20"
   dependencies:
     async-lock: "npm:^1.4.1"
     clean-git-ref: "npm:^2.0.1"
@@ -20409,7 +20409,7 @@ __metadata:
     simple-get: "npm:^4.0.1"
   bin:
     isogit: cli.cjs
-  checksum: 10c0/dabcdfc068dea05f9d39a4e27adaa9455019cbcb627323ae575b656ee4761e094af526dc9b60361a962238e1e8a58c1d291ec79f7be8dea6b25eb91394a7b9a7
+  checksum: 10c0/8ea6cd008be900d9c36b40ecfa0dae9ece3ac71a0bf1f380a26b73a76e16675961d06809a0da85aff884c88e65a097e82d2b0d163f39cf20be3cdb6d1290f0c3
   languageName: node
   linkType: hard
 
