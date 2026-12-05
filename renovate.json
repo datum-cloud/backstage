@@ -5,6 +5,17 @@
   ],
   "packageRules": [
     {
+      "description": "Hold every npm update three days instead of the shared two, because .yarnrc.yml sets npmMinimalAgeGate: 3d and Yarn 4 refuses to resolve a version younger than three days (YN0016), which leaves Renovate unable to write yarn.lock and fails every check that runs yarn install",
+      "matchManagers": [
+        "npm",
+        "bun"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "minimumReleaseAge": "3 days"
+    },
+    {
       "matchPackageNames": [
         "@backstage/**"
       ],
