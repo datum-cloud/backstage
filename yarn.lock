@@ -20394,8 +20394,8 @@ __metadata:
   linkType: hard
 
 "isomorphic-git@npm:^1.38.6":
-  version: 1.44.20
-  resolution: "isomorphic-git@npm:1.44.20"
+  version: 1.44.21
+  resolution: "isomorphic-git@npm:1.44.21"
   dependencies:
     async-lock: "npm:^1.4.1"
     clean-git-ref: "npm:^2.0.1"
@@ -20409,7 +20409,7 @@ __metadata:
     simple-get: "npm:^4.0.1"
   bin:
     isogit: cli.cjs
-  checksum: 10c0/8ea6cd008be900d9c36b40ecfa0dae9ece3ac71a0bf1f380a26b73a76e16675961d06809a0da85aff884c88e65a097e82d2b0d163f39cf20be3cdb6d1290f0c3
+  checksum: 10c0/1f4b25f76e53b23a4d6305363f73021f5b6677b3517325dacdfbea98e94fd1e91309cd8c27967e79e029c2a044393586e2445b4a225354c4314f3e2e707e9385
   languageName: node
   linkType: hard
 
@@ -30073,9 +30073,9 @@ __metadata:
   linkType: hard
 
 "undici@npm:^7.21.0, undici@npm:^7.24.0, undici@npm:^7.25.0, undici@npm:^7.30.1":
-  version: 7.30.2
-  resolution: "undici@npm:7.30.2"
-  checksum: 10c0/806e17f14fb49d2b63be314cf2be68efbe105469118b366d19a3cb6fd6686089220c74c1e8e947e6b337a16ff434c10c3860f3e637db314381c4ce8c071c3daf
+  version: 7.30.3
+  resolution: "undici@npm:7.30.3"
+  checksum: 10c0/8cb719e376026f3e812f8cf8f07a11aecb5dca2e89ce48953ce702851c97aab05a0301044101fc5aa4d22f56e6551e592e5876a961c70db0e15f0dcd4524e469
   languageName: node
   linkType: hard
 
