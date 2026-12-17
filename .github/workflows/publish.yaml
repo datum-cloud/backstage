@@ -25,7 +25,7 @@ jobs:
       contents: read
       packages: write
       attestations: write
-    uses: datum-cloud/actions/.github/workflows/publish-docker.yaml@cdb9dd1e0704b268c78e5456d7fb3794eefef572 # v1.33.0
+    uses: datum-cloud/actions/.github/workflows/publish-docker.yaml@4319a8bf0e9ef17478a8d2f7a630f60d0c2097ca # v1.33.1
     with:
       image-name: backstage
       context: .
@@ -93,7 +93,7 @@ jobs:
       id-token: write
       contents: read
       packages: write
-    uses: datum-cloud/actions/.github/workflows/publish-kustomize-bundle.yaml@cdb9dd1e0704b268c78e5456d7fb3794eefef572 # v1.33.0
+    uses: datum-cloud/actions/.github/workflows/publish-kustomize-bundle.yaml@4319a8bf0e9ef17478a8d2f7a630f60d0c2097ca # v1.33.1
     with:
       bundle-name: ghcr.io/datum-cloud/backstage-kustomize
       bundle-path: config
